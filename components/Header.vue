@@ -1,0 +1,85 @@
+<template>
+    <div class="menu header fixed">
+        <ModalLogin :book="login" @bookoff="loginOff()"/>
+        <ModalProfile/>
+        <b-navbar class="container container-header space-between" fixed="top" toggleable="md" type="dark" variant="info">
+        <b-navbar-toggle target="nav_collapse"></b-navbar-toggle>
+        <b-navbar-brand to="/">
+          <img src="images/logo.svg" class="logo" width="120">
+        </b-navbar-brand>
+        <b-collapse is-nav id="nav_collapse">          
+          <!-- Right aligned nav items -->
+          <b-navbar-nav class="ml-auto font-14 medium">
+            <b-navbar-nav>
+              <b-nav-item to="/vehicles" :class="current=='vehicles'?'current':''">Vehicles</b-nav-item>
+              <b-nav-item to="/rental-history" :class="current=='rental-history'?'current':''">Rental History</b-nav-item>
+              <b-nav-item to="/support" :class="current=='support'?'current':''">Support</b-nav-item>
+              <b-nav-item to="/contact-us" :class="current=='contact-us'?'current':''">Contact Us</b-nav-item>
+            </b-navbar-nav>
+           <b-nav-item-dropdown right>
+              <!-- Using button-content slot -->
+              <template slot="button-content">
+                <b-button 
+                  class="btn-dropdown btn-red medium font-14 flex justify" 
+                  type="submit">
+                    <img src="images/login.svg" width="14" class="profile-icon">
+                    <div style="width: 80px" class="nowrap">
+                      {{loginName}}
+                    </div>
+                </b-button>
+              </template>
+              <b-dropdown-item v-if="!isLogined" v-b-modal.modal-login-client>Client</b-dropdown-item>
+              <b-dropdown-item v-if="!isLogined" v-b-modal.modal-login-dealer>Dealer</b-dropdown-item>
+              <b-dropdown-item v-if="isLogined"  v-b-modal.modal-profile-client>Profile</b-dropdown-item>
+              <b-dropdown-item v-if="isLogined" @click="logout">Logout</b-dropdown-item>
+            </b-nav-item-dropdown>
+          </b-navbar-nav>
+        </b-collapse>
+      </b-navbar>  
+    </div>
+</template>
+
+<script>
+import ModalLogin from '~/components/ModalLogin.vue'
+import ModalProfile from '~/components/ModalProfile.vue'
+
+export default {
+  props: ['current', 'login'],
+  data() {
+    return {
+      isLogined: false,
+    }
+  },
+  components: {
+    ModalLogin,
+    ModalProfile
+  },
+  methods: {
+    logout(){      
+      this.$store.commit('logout');
+    },
+    loginOff(){
+      this.$emit('bookoff');
+    }
+  },
+  computed: {    
+    loginName() {
+      if (this.$store.getters.getUserData.DealerData.accessToken) {
+        this.isLogined = true;
+        //return this.$store.getters.getUserData.DealerData.Company
+        return 'allbikes';
+      }else if (this.$store.getters.getUserData.ClientData.accessToken) {
+        this.isLogined = true;
+        //return this.$store.getters.getUserData.ClientData.LoginName
+        return 'test user'
+      }else{
+        return 'Login'
+      }
+    }
+  },
+}
+</script>
+
+<style scoped>
+
+</style>

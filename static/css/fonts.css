@@ -1,0 +1,124 @@
+@font-face {
+    font-family: "Roboto-Black";    
+    src:url("../fonts/Roboto-Black.ttf")format("truetype");              
+}
+@font-face {
+    font-family: "Roboto-BlackItalic";   	
+    src:url("../fonts/Roboto-BlackItalic.ttf")format("truetype");           
+}
+@font-face {
+    font-family: "Roboto-Bold";   	
+    src:url("../fonts/Roboto-Bold.ttf")format("truetype");           
+}
+@font-face {
+    font-family: "Roboto-BoldItalic";   
+    src:url("../fonts/Roboto-BoldItalic.ttf")format("truetype");           
+}
+@font-face {
+    font-family: "Roboto-Italic";   
+    src:url("../fonts/Roboto-Italic.ttf")format("truetype");           
+}
+@font-face {
+    font-family: "Roboto-Light";   
+    src:url("../fonts/Roboto-Light.ttf")format("truetype");           
+}
+@font-face {
+    font-family: "Roboto-LightItalic";  
+    src:url("../fonts/Roboto-LightItalic.ttf")format("truetype");           
+}
+@font-face {
+    font-family: "Roboto-Medium";   
+    src:url("../fonts/Roboto-Medium.ttf")format("truetype");           
+}
+@font-face {
+    font-family: "Roboto-MediumItalic";
+    src:url("../fonts/Roboto-MediumItalic.ttf")format("truetype");           
+}
+@font-face {
+    font-family: "Roboto-Regular";  
+    src:url("../fonts/Roboto-Regular.ttf")format("truetype");           
+}
+@font-face {
+    font-family: "Roboto-Thin";  
+    src:url("../fonts/Roboto-Thin.ttf")format("truetype");           
+}
+@font-face {
+    font-family: "Roboto-ThinItalic";  
+    src:url("../fonts/Roboto-ThinItalic.ttf")format("truetype");           
+}
+
+
+
+
+/* @font-face {
+    font-family: "Roboto-Black";    
+    src:url("../fonts/eot/Roboto-Black.eot"),
+        url("../fonts/woff/Roboto-Black.woff")format("woff"),
+        url("../fonts/Roboto-Black.ttf")format("truetype");           
+}
+@font-face {
+    font-family: "Roboto-BlackItalic";      
+    src:url("../fonts/eot/Roboto-BlackItalic.eot"),
+        url("../fonts/woff/Roboto-BlackItalic.woff")format("woff"),
+        url("../fonts/Roboto-BlackItalic.ttf")format("truetype");           
+}
+@font-face {
+    font-family: "Roboto-Bold";     
+    src:url("../fonts/eot/Roboto-Bold.eot"),
+        url("../fonts/woff/Roboto-Bold.woff")format("woff"),
+        url("../fonts/Roboto-Bold.ttf")format("truetype");           
+}
+@font-face {
+    font-family: "Roboto-BoldItalic";   
+    src:url("../fonts/eot/Roboto-BoldItalic.eot"),
+        url("../fonts/woff/Roboto-BoldItalic.woff")format("woff"),
+        url("../fonts/Roboto-BoldItalic.ttf")format("truetype");           
+}
+@font-face {
+    font-family: "Roboto-Italic";   
+    src:url("../fonts/eot/Roboto-Italic.eot"),
+        url("../fonts/woff/Roboto-Italic.woff")format("woff"),
+        url("../fonts/Roboto-Italic.ttf")format("truetype");           
+}
+@font-face {
+    font-family: "Roboto-Light";   
+    src:url("../fonts/eot/Roboto-Light.eot"),
+        url("../fonts/woff/Roboto-Light.woff")format("woff"),
+        url("../fonts/Roboto-Light.ttf")format("truetype");           
+}
+@font-face {
+    font-family: "Roboto-LightItalic";  
+    src:url("../fonts/eot/Roboto-LightItalic.eot"),
+        url("../fonts/woff/Roboto-LightItalic.woff")format("woff"),
+        url("../fonts/Roboto-LightItalic.ttf")format("truetype");           
+}
+@font-face {
+    font-family: "Roboto-Medium";   
+    src:url("../fonts/eot/Roboto-Medium.eot"),
+        url("../fonts/woff/Roboto-Medium.woff")format("woff"),
+        url("../fonts/Roboto-Medium.ttf")format("truetype");           
+}
+@font-face {
+    font-family: "Roboto-MediumItalic";
+    src:url("../fonts/eot/Roboto-MediumItalic.eot"),
+        url("../fonts/woff/Roboto-MediumItalic.woff")format("woff"),
+        url("../fonts/Roboto-MediumItalic.ttf")format("truetype");           
+}
+@font-face {
+    font-family: "Roboto-Regular";  
+    src:url("../fonts/eot/Roboto-Regular.eot"),
+        url("../fonts/woff/Roboto-Regular.woff")format("woff"),
+        url("../fonts/Roboto-Regular.ttf")format("truetype");           
+}
+@font-face {
+    font-family: "Roboto-Thin";  
+    src:url("../fonts/eot/Roboto-Thin.eot"),
+        url("../fonts/woff/Roboto-Thin.woff")format("woff"),
+        url("../fonts/Roboto-Thin.ttf")format("truetype");           
+}
+@font-face {
+    font-family: "Roboto-ThinItalic";  
+    src:url("../fonts/eot/Roboto-ThinItalic.eot"),
+        url("../fonts/woff/Roboto-ThinItalic.woff")format("woff"),
+        url("../fonts/Roboto-ThinItalic.ttf")format("truetype");           
+} */
